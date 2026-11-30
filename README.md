@@ -13,10 +13,10 @@ Modular Programming.
 
 ## Tim Pengembang
 
-- Developer 1: Leader dan Modul Persegi
-- Developer 2: Modul Persegi Panjang
-- Developer 3: Modul Segitiga
-- Developer 4: Modul Lingkaran
+- Davin Wahyu Amanta: Leader dan Modul Persegi
+- Panji Cahya Nurani: Modul Persegi Panjang
+- Totti Kurnia Aji: Modul Segitiga
+- Naufal Rakha Krisnawan: Modul Lingkaran
 
 ## Cara Menjalankan Program
 
