@@ -13,9 +13,9 @@ Modular Programming.
 
 ## Tim Pengembang
 
-- Davin Wahyu Amanta: Leader dan Modul Persegi
-- Panji Cahya Nurani: Modul Persegi Panjang
-- Totti Kurnia Aji: Modul Segitiga
+- Davin Wahyu Amanta    : Leader dan Modul Persegi
+- Panji Cahya Nurani    : Modul Persegi Panjang
+- Totti Kurnia Aji      : Modul Segitiga
 - Naufal Rakha Krisnawan: Modul Lingkaran
 
 ## Cara Menjalankan Program
